@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.db
+approvals.jsonl
+outbox.jsonl
+drafts/
+published/
+exam_report.json
+doctor_report.json
+.env
