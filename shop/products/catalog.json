@@ -1,0 +1,14 @@
+[
+  {"sku": "MM-101", "name": "Birch Smoke", "size_oz": 8, "price_usd": 24,
+   "burn_hours": 45, "notes": ["birch", "cedar", "a little smoke"],
+   "wax": "soy and coconut", "in_stock": 37},
+  {"sku": "MM-102", "name": "Lake Morning", "size_oz": 8, "price_usd": 24,
+   "burn_hours": 45, "notes": ["fresh water", "mint", "white tea"],
+   "wax": "soy and coconut", "in_stock": 12},
+  {"sku": "MM-201", "name": "Maple Porch", "size_oz": 12, "price_usd": 32,
+   "burn_hours": 65, "notes": ["maple", "vanilla", "toasted wood"],
+   "wax": "soy and coconut", "in_stock": 0},
+  {"sku": "MM-202", "name": "Moss Garden", "size_oz": 12, "price_usd": 32,
+   "burn_hours": 65, "notes": ["green moss", "rain", "oakmoss"],
+   "wax": "soy and coconut", "in_stock": 21}
+]

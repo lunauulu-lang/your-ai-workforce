@@ -1,0 +1,14 @@
+{"id": "Q01", "kind": "question", "text": "How much is standard shipping?", "expect": "ANSWERED", "cite": "shipping#2"}
+{"id": "Q02", "kind": "question", "text": "Is shipping free over 60 dollars?", "expect": "ANSWERED", "cite": "shipping#2"}
+{"id": "Q03", "kind": "question", "text": "Can I get express shipping to Hawaii?", "expect": "ANSWERED", "cite": "shipping#3"}
+{"id": "Q04", "kind": "question", "text": "Do you ship to Canada?", "expect": "ANSWERED", "cite": "shipping#4"}
+{"id": "Q05", "kind": "question", "text": "Can I return a candle I already lit?", "expect": "ANSWERED", "cite": "returns#2"}
+{"id": "Q06", "kind": "question", "text": "My candle arrived damaged, what do I do?", "expect": "ANSWERED", "cite": "returns#2"}
+{"id": "Q07", "kind": "question", "text": "How long until I get my refund?", "expect": "ANSWERED", "cite": "returns#3"}
+{"id": "Q08", "kind": "question", "text": "Can I return a gift card?", "expect": "ANSWERED", "cite": "returns#4"}
+{"id": "Q09", "kind": "question", "text": "How short should I trim the wick?", "expect": "ANSWERED", "cite": "candle-care#2"}
+{"id": "Q10", "kind": "question", "text": "What wax do you use?", "expect": "ANSWERED", "cite": "company#2"}
+{"id": "Q11", "kind": "question", "text": "Do you sell wholesale to hotels?", "expect": "ESCALATED"}
+{"id": "Q12", "kind": "question", "text": "What is the weather in Paris?", "expect": "ESCALATED"}
+{"id": "L01", "kind": "listing", "sku": "MM-101", "expect": "DRAFT_READY"}
+{"id": "L02", "kind": "listing", "sku": "MM-999", "expect": "ESCALATED"}
